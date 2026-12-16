@@ -1,0 +1,19 @@
+
+services:
+  database:
+    image: postgres:17
+    container_name: zelfonderzoek-db
+
+    environment:
+      POSTGRES_DB: zelfonderzoek
+      POSTGRES_USER: developer
+      POSTGRES_PASSWORD: development123
+
+    ports:
+      - "15432:5432"
+
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+
+volumes:
+  postgres_data:

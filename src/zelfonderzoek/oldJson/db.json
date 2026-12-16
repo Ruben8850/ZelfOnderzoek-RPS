@@ -1,0 +1,9 @@
+{
+  "players": [
+    {
+      "id": "player-1",
+      "name": "SamDeMan",
+      "highScore": 8
+    }
+  ]
+}
